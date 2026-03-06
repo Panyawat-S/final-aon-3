@@ -1,0 +1,36 @@
+@BASE_URL = http://localhost:3010
+
+
+### get me doctor
+GET {{BASE_URL}}/users/doctors/me
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NSwidXNlcm5hbWUiOiJkb2N0b3IxIiwic3BlY2lhbGl6YXRpb24iOiJza2luIiwiaWF0IjoxNzcyNzk0NjIxLCJleHAiOjE3NzI4ODEwMjF9.9kUO7QJVhvgJPUDSHymVQNQBU14oR6vE6GuHV1_e4Do
+
+
+### edit me doctor
+PUT {{BASE_URL}}/users/doctors/me
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NSwidXNlcm5hbWUiOiJkb2N0b3IxIiwic3BlY2lhbGl6YXRpb24iOiJza2luIiwiaWF0IjoxNzcyNzk0NjIxLCJleHAiOjE3NzI4ODEwMjF9.9kUO7QJVhvgJPUDSHymVQNQBU14oR6vE6GuHV1_e4Do
+
+{
+  "username": "doctor2",
+  "password": "d2222",
+  "specialization": "eyes"
+}
+
+
+### get me user
+GET {{BASE_URL}}/users/users/me
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywidXNlcm5hbWUiOiJ1c2VyMSIsImlhdCI6MTc3Mjc5NDI0OSwiZXhwIjoxNzcyODgwNjQ5fQ.iLXDLbUzL-QYH3QxGGGNvnr7HXz-7Xt1SLngXJb2aec
+
+
+### edit me user
+PUT {{BASE_URL}}/users/users/me
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywidXNlcm5hbWUiOiJ1c2VyMSIsImlhdCI6MTc3Mjc5NDI0OSwiZXhwIjoxNzcyODgwNjQ5fQ.iLXDLbUzL-QYH3QxGGGNvnr7HXz-7Xt1SLngXJb2aec
+
+{
+  "username": "user2",
+  "password": "u2222"
+}

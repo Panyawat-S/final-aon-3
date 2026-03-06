@@ -1,0 +1,21 @@
+@BASE_URL = http://localhost:3010
+
+### post health-record
+POST {{BASE_URL}}/records/health-records
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywidXNlcm5hbWUiOiJ1c2VyMSIsImlhdCI6MTc3Mjc5NDI0OSwiZXhwIjoxNzcyODgwNjQ5fQ.iLXDLbUzL-QYH3QxGGGNvnr7HXz-7Xt1SLngXJb2aec
+
+{
+  "type": "string",
+  "value": "string"
+}
+
+### get health-record
+GET {{BASE_URL}}/records/health-records
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywidXNlcm5hbWUiOiJ1c2VyMSIsImlhdCI6MTc3Mjc5NDI0OSwiZXhwIjoxNzcyODgwNjQ5fQ.iLXDLbUzL-QYH3QxGGGNvnr7HXz-7Xt1SLngXJb2aec
+
+### delete health-record
+DELETE  {{BASE_URL}}/records/health-records/6
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywidXNlcm5hbWUiOiJ1c2VyMSIsImlhdCI6MTc3Mjc5NDI0OSwiZXhwIjoxNzcyODgwNjQ5fQ.iLXDLbUzL-QYH3QxGGGNvnr7HXz-7Xt1SLngXJb2aec
